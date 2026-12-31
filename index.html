@@ -4,17 +4,117 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>熊建的主页</title>
+  <meta name="description" content="熊建的个人主页：探索 AI 工具，分享有意思的发现。">
   <style>
-    body { margin:0; font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: linear-gradient(135deg,#0f172a,#1d4ed8); color:#fff; min-height:100vh; display:grid; place-items:center; }
-    main { text-align:center; padding:48px 24px; }
-    h1 { font-size: clamp(40px, 8vw, 72px); margin:0 0 16px; }
-    p { font-size: clamp(18px, 3vw, 24px); opacity:.88; margin:0; }
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(900px 500px at 15% -10%, rgba(59,130,246,.45), transparent 60%),
+        radial-gradient(800px 500px at 90% 10%, rgba(168,85,247,.35), transparent 60%),
+        linear-gradient(160deg, #0f172a, #111827 55%, #1e3a8a);
+      color: #f8fafc;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 56px 20px 40px; }
+    .badge {
+      display: inline-block; padding: 6px 14px; border-radius: 999px;
+      background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25);
+      font-size: 14px; letter-spacing: .04em;
+    }
+    h1 { font-size: clamp(44px, 9vw, 80px); margin: 22px 0 10px; line-height: 1.1; }
+    .sub { font-size: clamp(18px, 3.5vw, 24px); color: #cbd5e1; margin: 0 0 30px; line-height: 1.6; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 44px; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 12px; text-decoration: none;
+      font-weight: 600; font-size: 16px;
+    }
+    .btn-primary { background: #facc15; color: #111827; }
+    .btn-ghost { background: rgba(255,255,255,.1); color: #f8fafc; border: 1px solid rgba(255,255,255,.3); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 16px; }
+    .card {
+      background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16);
+      border-radius: 18px; padding: 24px;
+    }
+    .card h2 { margin: 0 0 10px; font-size: 20px; }
+    .card p { margin: 0; color: #cbd5e1; line-height: 1.7; }
+    .invite {
+      background: linear-gradient(135deg, rgba(250,204,21,.18), rgba(168,85,247,.18));
+      border: 1px solid rgba(250,204,21,.45); border-radius: 18px; padding: 28px 24px;
+      margin-bottom: 16px; text-align: center;
+    }
+    .invite h2 { margin: 0 0 8px; font-size: 24px; }
+    .invite p { color: #e2e8f0; line-height: 1.7; margin: 0 0 18px; }
+    .code-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; }
+    .code {
+      font-size: clamp(30px, 7vw, 44px); font-weight: 800; letter-spacing: .12em;
+      background: rgba(0,0,0,.35); border: 1px dashed rgba(250,204,21,.7);
+      border-radius: 14px; padding: 10px 22px;
+    }
+    button.copy {
+      cursor: pointer; border: 0; border-radius: 12px; padding: 14px 22px;
+      background: #facc15; color: #111827; font-size: 16px; font-weight: 700;
+    }
+    footer { text-align: center; color: #94a3b8; font-size: 14px; padding: 26px 0 6px; line-height: 1.8; }
+    footer a { color: #cbd5e1; }
   </style>
 </head>
 <body>
-  <main>
+  <div class="wrap">
+    <span class="badge">👋 你好，我是熊建 · jackxiong</span>
     <h1>熊建的主页</h1>
-    <p>网站建设中，敬请期待。</p>
-  </main>
+    <p class="sub">探索 AI 工具，折腾有意思的新东西，<br>把好用的发现分享给更多人。</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#invite">领取 Muse 邀请码</a>
+      <a class="btn btn-ghost" href="https://github.com/491457786-sys" target="_blank" rel="noopener">我的 GitHub</a>
+      <a class="btn btn-ghost" href="mailto:491457786@qq.com">给我发邮件</a>
+    </div>
+
+    <div class="grid">
+      <section class="card">
+        <h2>🤖 探索 AI</h2>
+        <p>正在体验 Muse 个人智能体：不只是聊天，还能帮忙处理日常事务、搭建网站、整理想法。</p>
+      </section>
+      <section class="card">
+        <h2>🌐 个人网站</h2>
+        <p>这个主页就是我刚用 GitHub Pages 搭起来的虚拟主机，之后会慢慢往里加内容。</p>
+      </section>
+      <section class="card">
+        <h2>📱 内容分享</h2>
+        <p>我会在抖音分享 AI 工具的使用体验和邀请信息，欢迎来一起玩。</p>
+      </section>
+    </div>
+
+    <section class="invite" id="invite">
+      <h2>🎁 邀请你体验 Muse</h2>
+      <p>注册 Muse 后，在 48 小时内到「设置」里兑换下面的推荐码，就能用我的邀请加入。</p>
+      <div class="code-row">
+        <span class="code" id="invite-code">6U99LY</span>
+        <button class="copy" type="button" onclick="copyCode(this)">复制邀请码</button>
+      </div>
+    </section>
+
+    <footer>
+      © 2027 熊建 · 用 GitHub Pages 搭建<br>
+      <a href="https://github.com/491457786-sys/491457786-sys.github.io" target="_blank" rel="noopener">查看本站源码</a>
+    </footer>
+  </div>
+  <script>
+    function copyCode(btn) {
+      var code = document.getElementById('invite-code').textContent.trim();
+      function done() { btn.textContent = '已复制 ✓'; setTimeout(function () { btn.textContent = '复制邀请码'; }, 2000); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(done).catch(function () { fallback(); });
+      } else { fallback(); }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = code; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    }
+  </script>
 </body>
 </html>
