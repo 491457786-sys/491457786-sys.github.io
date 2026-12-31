@@ -89,10 +89,14 @@
 
     <section class="invite" id="invite">
       <h2>🎁 邀请你体验 Muse</h2>
-      <p>注册 Muse 后，在 48 小时内到「设置」里兑换下面的推荐码，就能用我的邀请加入。</p>
+      <p>注册 Muse 后，在 48 小时内到「设置」里兑换下面的推荐码（任选一个），就能用我的邀请加入。</p>
       <div class="code-row">
-        <span class="code" id="invite-code">6U99LY</span>
-        <button class="copy" type="button" onclick="copyCode(this)">复制邀请码</button>
+        <span class="code">6U99LY</span>
+        <button class="copy" type="button" onclick="copyCode(this, '6U99LY')">复制邀请码</button>
+      </div>
+      <div class="code-row" style="margin-top:12px">
+        <span class="code">IPK4YU</span>
+        <button class="copy" type="button" onclick="copyCode(this, 'IPK4YU')">复制邀请码</button>
       </div>
     </section>
 
@@ -102,8 +106,7 @@
     </footer>
   </div>
   <script>
-    function copyCode(btn) {
-      var code = document.getElementById('invite-code').textContent.trim();
+    function copyCode(btn, code) {
       function done() { btn.textContent = '已复制 ✓'; setTimeout(function () { btn.textContent = '复制邀请码'; }, 2000); }
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(code).then(done).catch(function () { fallback(); });
